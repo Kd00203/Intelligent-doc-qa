@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# Vector store (large files)
+data/faiss.index
+data/chunks.pkl
+
+# User documents
+data/documents/
+
+# IDE
+.vscode/
+.idea/
+*.DS_Store
